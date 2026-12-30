@@ -1,5 +1,7 @@
 # NOCTURNE
 
+[View the live site](https://carinasylvester.github.io/nocturne/)
+
 An independent fragrance house imagined for the screen. Four unisex eaux de parfum move from velvet and candlelight through wet stone and sunlit linen to the cold reflection of steel.
 
 ![After Hours on a desktop display](docs/desktop.jpg)
@@ -48,6 +50,9 @@ Drag the bottle horizontally for a full turn. Tap the bottle or select **Rotate 
 ![Petrichor campaign](docs/rain.jpg)
 
 ## Verify and deploy
+
+GitHub Actions builds and publishes `dist/` on every push to `main`. Keep the Pages source set to **GitHub Actions**. The workflow can also be run manually from the Actions tab.
+
 
 ```sh
 npm run check
